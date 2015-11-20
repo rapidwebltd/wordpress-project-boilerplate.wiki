@@ -7,10 +7,10 @@ A internal Wordpress Theme boilerplate for handling new WordPress-based projects
 ## Installation
 ### Dependencies
 #### Bower Packages
-We use the same bower packages as [our Project Workflow](https://github.com/rapidwebltd/rapidweb-project-boilerplate/wiki/Installation-Guide#bower-packages).
+We use the same bower packages as the [Rapid Web Project Workflow](https://github.com/rapidwebltd/rapidweb-project-boilerplate/wiki/Installation-Guide#bower-packages).
 
 #### Gulp Tasks
-We use the same gulp tasks as [our Project Workflow](https://github.com/rapidwebltd/rapidweb-project-boilerplate/wiki/Installation-Guide#gulp-tasks).
+We use the same gulp tasks as the [Rapid Web Project Workflow](https://github.com/rapidwebltd/rapidweb-project-boilerplate/wiki/Installation-Guide#gulp-tasks).
 
 ### Installing the theme itself
 #### Via WP Cli
