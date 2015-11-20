@@ -20,7 +20,7 @@ wp theme install https://github.com/rapidwebltd/wordpress-project-boilerplate/ar
 #### Via the manual method
 Download the [zip file](https://github.com/rapidwebltd/wordpress-project-boilerplate/archive/master.zip) and extract it to the `wp-content/themes/` folder of your existing Wordpress Installation. 
 
-### Change Theme Information
+<!-- ### Change Theme Information !-->
 ## Theme Structure
 ```
 js/ - Unminified JS files
