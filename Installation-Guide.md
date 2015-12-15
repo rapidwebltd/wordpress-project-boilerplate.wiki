@@ -1,5 +1,5 @@
 # Wordpress Project Boilerplate
-A internal Wordpress Theme boilerplate for handling new WordPress-based projects.
+An internal Wordpress Theme boilerplate for handling new WordPress-based projects.
 * bower
 * nodejs & npm
 * WP Cli (Optional, but recommended)
